@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkCart | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Pink<span>Cart.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartButton">
+                    🛒 Cart <span id="cartCount">0</span>
+                </button>
+                <button class="menu-btn" id="menuButton">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO PINKCART</p>
+            <h1>Discover Your <span>Perfect Style</span></h1>
+            <p>
+                Shop the latest fashion, accessories and lifestyle
+                products at amazing prices.
+            </p>
+            <a href="#products" class="shop-btn">Shop Now →</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900"
+                alt="Fashion shopping store">
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div>🚚 <h3>Free Delivery</h3><p>On selected orders</p></div>
+        <div>💳 <h3>Secure Payment</h3><p>Safe shopping experience</p></div>
+        <div>🎁 <h3>Special Offers</h3><p>Great deals every day</p></div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+        <div class="section-heading">
+            <p class="tagline">OUR COLLECTION</p>
+            <h2>Explore Our Products</h2>
+            <p>Find your favourite products here.</p>
+        </div>
+
+        <!-- Search -->
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="categories" id="categories">
+            <button class="category-btn active" data-category="All">All</button>
+            <button class="category-btn" data-category="Fashion">Fashion</button>
+            <button class="category-btn" data-category="Electronics">Electronics</button>
+            <button class="category-btn" data-category="Accessories">Accessories</button>
+        </div>
+
+        <!-- Product Cards -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <p class="empty-message" id="emptyMessage">
+            No products found!
+        </p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div>
+            <p class="tagline">ABOUT PINKCART</p>
+            <h2>Your Favourite Online Shopping Destination</h2>
+            <p>
+                PinkCart is a simple and stylish online shopping
+                platform designed to make shopping easy and enjoyable.
+                Explore our collections and discover something special.
+            </p>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contact">
+        <h2>Stay Updated!</h2>
+        <p>Subscribe to receive our latest offers and updates.</p>
+        <form id="subscribeForm">
+            <input type="email" id="emailInput"
+                   placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <p id="subscribeMessage"></p>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Shopping Cart</h2>
+                <button id="closeCart" class="close-btn">✕</button>
+            </div>
+
+            <div class="cart-items" id="cartItems"></div>
+
+            <div class="cart-footer">
+                <h3>Total: <span id="cartTotal">₹0</span></h3>
+                <button id="checkoutButton" class="checkout-btn">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">Pink<span>Cart.</span></a>
+        <p>© 2026 PinkCart. All Rights Reserved.</p>
+        <p>Designed using HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
